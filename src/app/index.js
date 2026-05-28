@@ -16,8 +16,8 @@ export default function Index() {
 
         { /* Logo do sistema */}
           <Link href='/'>
-            <Text style={styles.logoP1}>Tech</Text>
-            <Text style={styles.logoP2}>Educa</Text>
+            <Text style={styles.logoP1}>Café</Text>
+            <Text style={styles.logoP2}>Central</Text>
           </Link>
 
           { /* Menu de Navegação */}
@@ -42,16 +42,16 @@ export default function Index() {
         <View style={styles.hero}>
           <View style={styles.heroContent}>
         { /* Título Principal */}
-          <Text style={styles.heroTitulo}> Formação em Tecnologia para o mercado real</Text>
+          <Text style={styles.heroTitulo}> 100% de graos natura real</Text>
           
           { /* Descrição */}
           <Text style={styles.descricao}>
-            Aprenda desenvolvimento web, lógica e banco de dados
+            Aprenda o nosso segredo
           </Text>
 
           { /* Aviso sobre Login */}
           <Text style={styles.avisoLogin}>
-            Para visualizar os cursos, é necessário fazer login
+            Para visualizar o cardapio, é necessário fazer login
           </Text>
 
           { /* Botão principal */}
@@ -77,7 +77,7 @@ export default function Index() {
           <View style={styles.container}>
           
           { /* Título da Seção */}
-          <Text style ={styles.tituloDestaque}>Por que estudar na TechEduca?</Text>
+          <Text style ={styles.tituloDestaque}>Por que visitar o café Central?</Text>
 
           <View style={styles.cards}>
           
@@ -85,23 +85,23 @@ export default function Index() {
 
           { /* CARD 1 */}
           <View style = {styles.card}>
-            <Text style = {styles.cardTitulo}>Projetos Reais</Text> { /* Título */}
+            <Text style = {styles.cardTitulo}>  Café totalmente natural </Text> { /* Título */}
             <Text style = {styles.cardDescricao}> { /* Descrição */}
-              Você desenvolve sites com base em situações profissionais
+                  O café fica bem melhor junto da familia
             </Text>
           </View>
 
           { /* CARD 2 */}
           <View style = {styles.card}>
-            <Text style = {styles.cardTitulo}>Materiais Didáticos</Text>
+            <Text style = {styles.cardTitulo}>ingrediantes de qualidade</Text>
             <Text style = {styles.cardDescricao}>
-              Conteúdos e exercícios práticos
+              Receitas e pães de cortesia 
             </Text>
           </View>
 
           { /* CARD 3 */}
           <View style = {styles.card}>
-            <Text style = {styles.cardTitulo}>Suporte do Instrutor</Text>
+            <Text style = {styles.cardTitulo}>Suporte do padeiro</Text>
             <Text style = {styles.cardDescricao}>
               Acompanhamento durante todo processo
             </Text>
@@ -115,7 +115,7 @@ export default function Index() {
         { /* Parte final da página */}
         <View style={styles.rodape}>
           { /* Texto de direitos de autorais */}
-          <Text style={styles.textoRodape}> 2026 TechEduca. Todos os direitos reservados.</Text>
+          <Text style={styles.textoRodape}> 2026 CaféCentral. Todos os direitos reservados.</Text>
 
           { /* Links de Contato */}
           <Link href='/contato'>
@@ -130,20 +130,20 @@ export default function Index() {
 const styles = StyleSheet.create(
   {
     topo: {
-      backgroundColor: '#1a4db3',
+      backgroundColor: '#8A00C4',
       padding:20,
       alignItems: 'center',
       gap: 10,
     },
 
     logoP1: {
-      color:'#ffffff',
+      color:'#8A00C4',
       fontSize:24,
       fontWeight: 'bold',
     },
 
     logoP2: {
-      color:'#ff6a00',
+      color:'#fffff',
       fontSize:24,
       fontWeight: 'bold',
     },
